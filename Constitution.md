@@ -3,7 +3,7 @@ The Application is written in `Python` and uses `Django` as the backend framewor
 The frontend is build with `HTMX`.
 The documentation is built with `MyST` and `Sphinx`.
 When a task requires refactoring of existing code, do the refactor first in a dedicated step.
-We use TDD strictly. 
+We use TDD strictly: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced. 
 All features must be covered with test.
 The backend uses pytest as the testing framework, the frontend is tested with playwright.
 Use property based testing with `hypothesis` for the backend and `fast-check` for the frontend.
