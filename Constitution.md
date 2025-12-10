@@ -11,4 +11,4 @@ We prefer functional programming patterns.
 View logic, business logic, and database access MUST be strictly separated.
 Modules should be small and serve a single purpose.
 Documentation is a first class citizen. All functions have to be documented with a docstring. Do NOT document what the function does, DO document why and when to use the function. They get included with `sphinx.ext.autodoc` in the documentation.
-Add use facing documentation and developer documentation to the sphinx docs. Always check that the documentation is up-to-date and not outdated.
+Add user facing documentation and developer documentation to the sphinx docs. Always check that the documentation is up-to-date and not outdated.
