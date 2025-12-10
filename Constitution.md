@@ -1,5 +1,5 @@
 The Application is written in Python and uses Django as the backend.
-The frontend is build with HTMX
+The frontend is build with HTMX.
 We use TDD strictly. 
 All features must be covered with test.
 The backend uses pytest as the testing framework, the frontend is tested with playwright.
