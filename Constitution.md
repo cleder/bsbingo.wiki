@@ -1,3 +1,4 @@
+A multiplayer “Bullshit Bingo” game for meetings, where coworkers simultaneously mark corporate buzzwords as they appear.
 The Application is written in `Python` and uses `Django` as the backend framework.
 The frontend is build with `HTMX`.
 The documentation is built with `MyST` and `Sphinx`.
